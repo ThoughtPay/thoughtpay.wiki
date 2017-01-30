@@ -1,10 +1,11 @@
-The repo lives on ThoughtWorks GitHub: https://github.com/ThoughtWorksInc/baton  
-Ask anyone currently on the team and they should be able to add you to the repo by adding your github username to the list of collaborators in Settings.
+The repo lives on GitHub: https://github.com/ThoughtPay/thoughtpay
 
-Add yourself to the SNAP-CI pipeline by logging in [here](https://snap-ci.com/) with your GitHub credentials.
+1. Ask anyone currently on the team and they should be able to add you to the repo by adding your github username to the list of collaborators in Settings.
+
+2. Add yourself to the SNAP-CI pipeline by logging in [here](https://snap-ci.com/) with your GitHub credentials.
   * Add the baton repo
   * If you don't see the repo, click 'I don't see all repositories' and authorize SNAP-CI to access your private repos on GitHub.
-    * You should now see ThoughtWorks on the left bar, and baton under that.
+    * You should now see ThoughtPay on the left bar.
     * Click it to start collaborating on builds of that project.
 
 Follow the Project setup steps in the [README](https://github.com/ThoughtWorksInc/baton/blob/master/README.md)
