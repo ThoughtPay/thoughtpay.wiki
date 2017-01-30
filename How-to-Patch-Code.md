@@ -21,10 +21,10 @@ OR, you command line it:
 
 **APPLYING PATCH**  
 git apply --stat patchName.patch  
-   * Look at all changes in patch
+   * Looks at all changes in patch
 
 git apply --check patchName.patch  
-   * See if it will pose any merge problems -- know what you’re getting yourself into
+   * Sees if it will pose any merge problems -- know what you’re getting yourself into
 
 git am --signoff < patchName.patch  
    * Applies the patch and provides signoff message about who applied the patch
