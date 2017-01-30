@@ -1,9 +1,9 @@
 **Don’t branch, PATCH!**
 The work day is over and your pair is anchoring the story, but the code you’ve been working on all day is on your machine. While you should have been pushing consistently all day, sometimes that’s not possible because you have bizarre failing tests and heartbreak. You might be tempted to make a branch to get the code to your pair for the next day, but instead #PatchItToYourPair #ImSorry #ITried
 
-******EASIEST METHOD:******
+******EASIEST METHOD******
   
-**You can straight up patch (creating and applying) through IntelliJ: on top menu, go VCS > Create Patch… or Apply Patch… and follow instructions.**
+_You can straight up patch (creating and applying) through IntelliJ: on top menu, go VCS > Create Patch… or Apply Patch… and follow instructions._
 
 OR, you command line it:
 
