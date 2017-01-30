@@ -2,9 +2,9 @@
 
 ###Intro to ThoughtPay 
 **[Tech Stack](The-Tech-Stack)**  
-**[GO Pipeline](The-Go-Pipeline)**   
-**[GitHub Repo](ThougthPay-Repo)**  
-**[Mingle Story Wall](Mingle)**    
+**[Build Pipeline](The-Go-Pipeline)**   
+**[Code Repository](ThougthPay-Repo)**  
+**[Story Wall](Mingle)**    
 **[Testing](Testing)**       
 **[Our Git Workflow](Our-Typical-Git-Workflow)**   
   
