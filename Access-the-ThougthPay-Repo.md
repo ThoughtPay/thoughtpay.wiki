@@ -8,7 +8,7 @@ The repo lives on GitHub: https://github.com/ThoughtPay/thoughtpay
     * You should now see ThoughtPay on the left bar.
     * Click it to start collaborating on builds of that project.
 
-Follow the Project setup steps in the [README](https://github.com/ThoughtWorksInc/baton/blob/master/README.md)
+Follow the Project setup steps in the [README](https://github.com/ThoughtPay/thoughtpay/blob/master/README.md)
 
 All development is done on the master branch. Teams and individuals working on any development should work on this branch (and avoid any feature branching). Before you leave at the end of the day make sure to push all your code to master (feature toggled if the story isn’t finished).
  
