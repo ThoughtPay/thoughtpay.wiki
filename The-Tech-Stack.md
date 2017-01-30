@@ -12,7 +12,7 @@ Common to All Environments:
   * HTML 5
   * Java 8
   * JUnit/Mockito Version 4.11
-  * Spring Spring MVC Version 4.2.5
+  * Spring MVC Version 4.2.5
   * Hibernate Version TBD
   * Jasmine Version TBD
   * Gradle Version 2.0
