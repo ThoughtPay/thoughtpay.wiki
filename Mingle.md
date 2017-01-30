@@ -1,6 +1,7 @@
 In order to view the [Mingle Wall](https://internal.mingle-staging.thoughtworks.com/projects/thoughtpay/overview) you must be added to it by a current Project Admin from the mingle page. 
 
 How to Add Someone to the Mingle Wall:  
+
 1. Logged in as a Project Admin, go to the Mingle wall  
 
 2. In the top right, click where it says "Project Admin" next to the gear symbol  
