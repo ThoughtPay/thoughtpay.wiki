@@ -2,9 +2,9 @@
 A dictionary for everything confusing in our spring app
 
 ###Confusing files
-[build.gradle](#build.gradle)
-[mvc-dispatcher-servlet.xml](#mvc-dispatcher-servlet.xml)
-[web.xml](#web.xml)
+[build.gradle](#buildgradle)
+[mvc-dispatcher-servlet.xml](#mvc-dispatcher-servletxml)
+[web.xml](#webxml)
 
 ###build.gradle
 Defines your project
