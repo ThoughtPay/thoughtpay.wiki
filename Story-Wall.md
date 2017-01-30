@@ -1,0 +1,5 @@
+Our story wall is hosted on Mingle: [Virtual Wall](https://internal.mingle-staging.thoughtworks.com/projects/thoughtpay/cards/grid?color_by=type&excluded%5B%5D=Release&excluded%5B%5D=Iteration&group_by%5Blane%5D=status&lanes=In+Analysis%2CReady+For+Dev%2CIn+Dev%2CReady+For+QA%2CIn+QA%2CReady+For+Showcase%2CBlocked&tab=Virtual+Wall&tf_iteration%5B%5D=%5BRelease+Tree+-+Iteration%5D%5Bis%5D%5B%28Current+Iteration%29%5D&tf_release%5B%5D=%5BRelease+Tree+-+Release%5D%5Bis%5D%5B%28Current+Release%29%5D&tree_name=Release+Tree)
+
+If you are not authorized to view the wall, please ask somebody on the project to add you as a team member on Mingle.
+
+If you are an administrator on the mingle project, you can manage [ThoughtPay team members](https://internal.mingle-staging.thoughtworks.com/projects/thoughtpay/team/list) in the Project Admin part of the site.
