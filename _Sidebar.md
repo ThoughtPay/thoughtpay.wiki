@@ -1,8 +1,8 @@
 **[Home](home)**  
 
 ###Intro to ThoughtPay 
-**[Tech Stack](The-Tech-Stack)**  
-**[The GO Pipeline](The-Go-Pipeline)**   
+**[ThoughtPay Tech Stack](The-Tech-Stack)**  
+**[ThoughtPay GO Pipeline](The-Go-Pipeline)**   
 **[Access the Repo](Access-the-ThougthPay-Repo)**   
 **[Testing](Testing)**       
 **[Our Git Workflow](Our-Typical-Git-Workflow)**   
