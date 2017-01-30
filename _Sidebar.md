@@ -1,7 +1,12 @@
 **[Home](home)**  
 
-### Setting up ThoughtPay 
-**[Access the Repo](Access-the-ThougthPay-Repo)**       
+### Intro to ThoughtPay 
+**[Tech Stack](The-Tech-Stack)**  
+**[Access the Repo](Access-the-ThougthPay-Repo)**   
+**[Testing](Testing)**       
 **[Our Git Workflow](Our-Typical-Git-Workflow)**   
-**[Tech Stack](The-Tech-Stack)**    
+  
+
+
+##Software Help
 **[Setting up JAVA_HOME](Setting up JAVA_HOME)** 
