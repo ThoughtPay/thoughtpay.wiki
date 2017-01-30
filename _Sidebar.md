@@ -11,3 +11,5 @@
 
 ##Software Help
 **[Setting up JAVA_HOME](Setting up JAVA_HOME)** 
+
+##How Tos!
