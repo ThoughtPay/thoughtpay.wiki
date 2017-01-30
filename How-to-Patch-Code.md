@@ -11,7 +11,7 @@ OR, you command line it:
 * Before you patch, you need to git commit your changes
 * DO NOT include “dist” or “bundle”  .js files in the commit!
 * git format-patch -1 HEAD  
-      *The patchName will be the commit message
+      * The patchName will be the commit message
 * All commits that are ahead of master branch will be in the .patch file
 * Your .patch file will appear in project directory
 * Email the patch to your pair. 
@@ -21,11 +21,11 @@ OR, you command line it:
 
 **APPLYING PATCH**  
 git apply --stat patchName.patch  
-   *Look at all changes in patch
+   * Look at all changes in patch
 
 git apply --check patchName.patch  
-   *See if it will pose any merge problems -- know what you’re getting yourself into
+   * See if it will pose any merge problems -- know what you’re getting yourself into
 
 git am --signoff < patchName.patch  
-   *Applies the patch and provides signoff message about who applied the patch
+   * Applies the patch and provides signoff message about who applied the patch
 
