@@ -1,6 +1,5 @@
-* Checkout master and pull to make sure your code is up to date
+* Make sure your code is up to date
 ```
-        git checkout master
         git pull --rebase
 ```
 * Start working on your story committing often  
