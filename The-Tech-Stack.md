@@ -1,15 +1,10 @@
-Repo:           Git
-Story Wall:	Mingle   
-
-MyTW group:	ThoughtPay  
-
-Pipeline:	GoCD  
-
-App Domain:	Account Transfers  
-
-App Name:	ThoughtPay  
-
-Google drive:	Drive    
+**Repo:**           Git
+**Story Wall:**	Mingle   
+**MyTW group:**	ThoughtPay  
+**Pipeline:**	GoCD  
+**App Domain:**	Account Transfers  
+**App Name:**	ThoughtPay  
+**Google drive:**	Drive    
 
 
 
