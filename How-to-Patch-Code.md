@@ -6,7 +6,7 @@ You can straight up patch (creating and applying) through IntelliJ: on top menu,
 
 OR, you command line it:
 
-**CREATING PATCH**
+**CREATING PATCH**  
 
 * Before you patch, you need to git commit your changes
 * DO NOT include “dist” or “bundle”  .js files in the commit!
@@ -19,7 +19,7 @@ OR, you command line it:
 * If you want a patch for every single commit: git format-patch master
 
 
-**APPLYING PATCH**
+**APPLYING PATCH**  
 git apply --stat patchName.patch
    *Look at all changes in patch
 
