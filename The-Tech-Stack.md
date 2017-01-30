@@ -13,8 +13,8 @@ Common to All Environments:
   * Java 8
   * JUnit/Mockito Version 4.11
   * Spring Spring MVC Version 4.2.5
-  * Hibernate
-  * Jasmine
+  * Hibernate Version TBD
+  * Jasmine Version TBD
   * Gradle Version 2.0
 
 
