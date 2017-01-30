@@ -13,3 +13,4 @@
 **[Setting up JAVA_HOME](Setting up JAVA_HOME)** 
 
 ##How Tos!
+**[How to Patch Code](How-to-Patch-Code)**  
