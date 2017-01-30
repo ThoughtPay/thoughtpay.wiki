@@ -1,6 +1,6 @@
 **[Home](home)**  
 
-### Intro to ThoughtPay 
+###Intro to ThoughtPay 
 **[Tech Stack](The-Tech-Stack)**  
 **[The GO Piepline](The-Go-Pipeline)**   
 **[Access the Repo](Access-the-ThougthPay-Repo)**   
