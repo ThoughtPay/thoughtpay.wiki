@@ -9,5 +9,6 @@
 **[Running Tests](Testing)**   
   
 ##Software Help
+**[Help me! I don't understand the code!](Help-me!-I-don't-understand-the-code!)**
 **[Setting up JAVA_HOME](Setting up JAVA_HOME)**  
 **[How to Patch Code](How-to-Patch-Code)**
