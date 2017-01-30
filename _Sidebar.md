@@ -5,7 +5,7 @@
 **[Build Pipeline](The-Go-Pipeline)**   
 **[Code Repository](ThougthPay-Repo)**  
 **[Story Wall](Mingle)**    
-**[Testing](Testing)**       
+**[Running Tests](Testing)**       
 **[Our Git Workflow](Our-Typical-Git-Workflow)**   
   
 
