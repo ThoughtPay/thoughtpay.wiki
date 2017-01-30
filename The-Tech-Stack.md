@@ -11,11 +11,11 @@
 Common to All Environments:  
   * HTML 5
   * Java 8
-  * JUnit/Mockito
-  * Spring Spring MVC
+  * JUnit/Mockito Version 4.11
+  * Spring Spring MVC Version 4.2.5.RELEASE
   * Hibernate
   * Jasmine
-  * Gradle
+  * Gradle Version 2.0
 
 
 QA, Staging, Production:  
