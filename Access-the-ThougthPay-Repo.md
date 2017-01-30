@@ -1,4 +1,4 @@
-The repo lives on GitHub: https://github.com/ThoughtPay/thoughtpay
+The repo lives on [GitHub](https://github.com/ThoughtPay/thoughtpay):
 
 1. Ask anyone currently on the team and they should be able to add you to the repo by adding your github username to the list of collaborators in Settings.
 
