@@ -10,5 +10,8 @@
   
 ##Software Help
 **[Help me! I don't understand the code!](Help-me!-I-don't-understand-the-code!)**   
-**[Setting up JAVA_HOME](Setting up JAVA_HOME)**  
-**[How to Patch Code](How-to-Patch-Code)**
+
+##How Tos
+**[How to Patch Code](How-to-Patch-Code)**  
+**[How to Add Someone to Mingle](Mingle)**  
+**[How to Setup JAVA_HOME](Setting up JAVA_HOME)**  
