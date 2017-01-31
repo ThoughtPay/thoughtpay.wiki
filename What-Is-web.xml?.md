@@ -1,4 +1,6 @@
 ###web.xml
+
+Confusing File: [web.xml](#webxml)  
 This is where you define the configuration of your web application. Also defines the dispatcher servlet. The Dispatcher Servlet handles web requests. Every web request has to go through it, and it will dispatch the web request to suitable handlers.
 
 
