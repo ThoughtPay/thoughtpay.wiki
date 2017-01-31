@@ -1,5 +1,7 @@
 ###build.gradle
-Defines your project
+Confusing file: [build.gradle](#buildgradle)
+
+It defines your project!
 
 * `jettyRun.contextPath`:   root of webapp
 * `task wrapper(type: Wrapper)`:  tied to a specific version of gradle, lets you run the gradle app without actually having gradle installed
