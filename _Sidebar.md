@@ -8,7 +8,7 @@
 **[Development Workflow](Our-Typical-Git-Workflow)**  
 **[Running Tests](Running-Tests)**   
 **[Team Practices](Team-Practices)**  
-
+**[File Structure](File-Structure)**
   
 ##Software Help
 
