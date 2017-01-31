@@ -13,6 +13,8 @@
 **[Confusing File: mvc-dispatcher-servlet.xml](What-Is-mvc-dispatcher-servlet.xml%3F)**   
 **[Confusing File: web.xml](What-Is-web.xml%3F)**  
 
+##Help Understanding the Code!
+
 ##How Tos
 **[How to Patch Code](How-to-Patch-Code)**  
 **[How to Add Someone to Mingle](Mingle)**  
