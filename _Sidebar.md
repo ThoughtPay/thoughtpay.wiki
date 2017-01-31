@@ -9,7 +9,7 @@
 **[Running Tests](Running-Tests)**   
   
 ##Software Help
-**[Help me! I don't understand the code!](Help-me!-I-don't-understand-the-code!)**   
+**[Confusing File: build.gradle](What-Is-build.gradle%3F)**   
 
 ##How Tos
 **[How to Patch Code](How-to-Patch-Code)**  
