@@ -7,6 +7,8 @@
 **[Story Wall](Mingle)**    
 **[Development Workflow](Our-Typical-Git-Workflow)**  
 **[Running Tests](Running-Tests)**   
+**[Team Practices](Team-Practices)**  
+
   
 ##Software Help
 
