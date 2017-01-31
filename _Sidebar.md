@@ -6,7 +6,7 @@
 **[Code Repository](ThougthPay-Repo)**  
 **[Story Wall](Mingle)**    
 **[Development Workflow](Our-Typical-Git-Workflow)**  
-**[Running Tests](Testing)**   
+**[Running Tests](Running-Tests)**   
   
 ##Software Help
 **[Help me! I don't understand the code!](Help-me!-I-don't-understand-the-code!)**   
