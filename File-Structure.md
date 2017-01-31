@@ -15,7 +15,7 @@
 - `README.md`
 - `.gitignore`
 
-## Tools and Their Related Files
+## Tools and Their Relevant Files
 
 ### Spring Files
 - [`src/main/webapp/WEB-INF/web.xml`](What-Is-web.xml%3F)
