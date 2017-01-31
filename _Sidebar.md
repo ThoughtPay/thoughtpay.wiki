@@ -19,5 +19,5 @@
 ##How Tos
 **[How to Patch Code](How-to-Patch-Code)**  
 **[How to Add Someone to Mingle](Mingle)**  
-**[How to Setup JAVA_HOME](Setting up JAVA_HOME)** 
+**[How to Setup JAVA_HOME](Setting up JAVA_HOME)**   
 **[How to Format Commit Message](Commit-Format)**   
