@@ -3,7 +3,7 @@
 ##Overview
 **[Tech Stack](The-Tech-Stack)**  
 **[Build Pipeline](The-Go-Pipeline)**   
-**[Code Repository](ThougthPay-Repo)**  
+**[Code Repository](ThoughtPay-Repo)**  
 **[Story Wall](Mingle)**    
 **[Development Workflow](Our-Typical-Git-Workflow)**  
 **[Running Tests](Running-Tests)**   
