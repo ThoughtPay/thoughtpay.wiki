@@ -2,7 +2,7 @@
 
 For new members of the development team, there are a number of things that need to be set up:
 - GitHub
-- Mingle
+- [Mingle](Mingle)
 - Slack
 - Google Calendar
 - Google Drive shared folder
