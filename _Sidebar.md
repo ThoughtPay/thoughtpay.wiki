@@ -22,5 +22,6 @@
 **[How to Patch Code](How-to-Patch-Code)**  
 **[How to Add Someone to Mingle](Mingle)**  
 **[How to Setup JAVA_HOME](Setting up JAVA_HOME)**   
-**[How to Format Commit Message](Commit-Format)**
-**[How to Hibernate](https://docs.google.com/presentation/d/1GptQc5E2Q0OHBIrs_MZp3z0JFj88GDutTXy9ME3LcUE/edit#slide=id.g1c37a233a9_0_24)**
+**[How to Format Commit Message](Commit-Format)**  
+**[How to Hibernate](https://docs.google.com/presentation/d/1GptQc5E2Q0OHBIrs_MZp3z0JFj88GDutTXy9ME3LcUE/edit#slide=id.g1c37a233a9_0_24)**  
+**[How to Add Team Members](Team-Membership)**
