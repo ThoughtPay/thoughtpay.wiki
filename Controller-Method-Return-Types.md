@@ -11,7 +11,7 @@ There are two main return types: String and ModelAndView.
     }
 ```
 
-**ModelAndView**: to be used when you also need to add to or update the model.
+**ModelAndView**: to be used when you also need to add to or update the model. Here "UserList", the name of the new view, is passed into the constructor of the ModelAndView we return, rather than returned as a string in the previous example.
    Example:
 ``` java
 @RequestMapping("/listUsers")
@@ -26,5 +26,4 @@ public ModelAndView listUsers() {
 }
 ```
 
-## For more information on Spring MVC controllers see:
-[this helpful tutorial](http://www.codejava.net/frameworks/spring/14-tips-for-writing-spring-mvc-controller)
+## For more information on Spring MVC controllers see [this helpful tutorial](http://www.codejava.net/frameworks/spring/14-tips-for-writing-spring-mvc-controller).
