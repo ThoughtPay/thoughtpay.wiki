@@ -1,5 +1,5 @@
 ## Structure
-* 1-week iterations (Konbon-esque?) (at least to start)
+* 1-week iterations (Kanban-esque?) (at least to start)
 * Analyst lead - Standup, point of contact for communication with PO regarding business requirements
 
 
